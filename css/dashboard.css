@@ -1,0 +1,162 @@
+@charset "utf-8";
+body {
+    margin: 0;
+    font-family: "Noto Sans KR";
+}
+
+
+.contaioner{
+    width: 393px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #FAFAE2;
+    height: 1066px;
+}
+
+.contaioner .topnav {
+    position: fixed;
+    display: flex;
+    background-color: #FFFFFF;
+    padding-top: 6px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 6px;
+    z-index: 1000;
+	}
+
+.contaioner .topnav .top {
+    width: 353px;
+    height: 39px;
+    padding-top: 5px;
+	display: flex;
+	gap: 262px;
+}
+.top .logo  {
+    width: 63px;
+    height: 33px;
+	font-family: "Ownglyph PDH";
+	font-size: 30px;
+}
+
+.topnav .top img {
+    margin-right: 7px;
+}
+
+.contaioner .bottom-nav {
+    background-color: #FFFFFF;
+    position: fixed;
+    height: 65px;
+    bottom: 0;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+    display: flex;
+    padding-top: 4px;
+    padding-right: 31px;
+    padding-left: 32px;
+    justify-content: center;
+	box-shadow: 0 -2px 5px 0 rgba(0, 0, 0, 0.25);
+	z-index: 1999;
+}
+
+.contaioner .bottom-nav .bottom {
+    display: flex;
+    align-items: center;
+    height: 58px;
+    gap: 18px;
+    margin-top: 0px;
+}
+
+.contaioner .fairy {
+    position: relative;
+    margin-top: 0px;
+    padding-top: 20px;
+}
+.contaioner .fairy .img1 {
+	position:absolute;
+	z-index: 1;
+}
+.contaioner .fairy .img2 {
+	position:absolute;
+	z-index: 2;
+	top:100px;
+    left:132px;
+}
+.contaioner main {
+	position: relative;
+}
+.contaioner main .img1 {
+	position:absolute;
+	z-index: 1;
+	top:140px;
+    left:139px;
+}
+.contaioner main .text {
+    position: absolute;
+    width: 210px;
+    height: 130px;
+    top: 190px;
+    left: 149px;
+    z-index: 2;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+main .text table {
+    margin-left: 0px;
+}
+
+.contaioner main .freeze {
+    width: 160px;
+    height: 90px;
+	position:absolute;
+	z-index: 4;
+	top: 305px;
+    left: 45px;
+}
+.contaioner main .chilled {
+    width: 168px;
+    height: 115px;
+    position: absolute;
+    z-index: 4;
+    top: 400px;
+    left: 40px;
+}
+.contaioner main .other {
+    width: 138px;
+    height: 115px;
+    position: absolute;
+    z-index: 4;
+    top: 400px;
+    left: 215px;
+}
+
+
+
+.contaioner main .img2 {
+	position:absolute;
+	z-index: 3;
+	top:290px;
+    left:0;
+}
+.contaioner .newbotton {
+    border-radius: 20px;
+    background-color: #D3F36B;
+    width: 191px;
+    height: 38px;
+    margin-top: 600px;
+    margin-left: 101px;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 30px;
+    text-align: center;
+	border: none;
+}
+.contaioner .todaybest {
+    width: 353px;
+	height: 152px;
+    margin-left: 20px;
+    margin-top: 47px;
+}
+.contaioner .todaybest .img1 {
+    margin-bottom: 5px;
+}

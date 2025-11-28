@@ -1,0 +1,227 @@
+@charset "utf-8";
+
+body {
+    margin: 0;
+    font-family: "Noto Sans KR";
+    color: #24282C;
+}
+
+.contaioner{
+    width: 393px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #FAFAE2;
+    height: 852px;
+}
+
+.title{
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    width: 353px;
+    margin-top: 85px;
+    margin-right: auto;
+    margin-left: 20px;
+    margin-bottom: 0;
+    position: absolute;
+}
+
+.contaioner table {
+    margin-top: 30px;
+    margin-left: 16px;
+	position: absolute;
+	top:120px;
+}
+	
+table tr td {
+    font-weight: 400;
+    font-size: 14px;
+    font-style: normal;
+    line-height: normal;	
+}
+
+tr td input {
+    width: 345px;
+    border-radius: 10px;
+    height: 40px;
+    border: none;
+}
+
+table tr + tr td {
+    padding-top: 16px; /* 혹은 margin-top: 16px; */
+}
+
+td .label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* 검색 박스 전체 */
+.search-box {
+    width: 345px;
+    height: 38px;
+    background: #ffffff;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+/* 입력창 */
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+    font-family: "Noto Sans KR";
+}
+
+/* 아이콘 영역 */
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* 아이콘 공통 */
+.icon24 {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+
+.quantity-row {
+    width: 345px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+	gap:5px;
+	justify-content: flex-start;
+}
+
+.qty-btn,
+#quantity,
+#unit {
+    height: 40px;
+    line-height: 40px;
+    box-sizing: border-box;
+	color: #24282C;
+}
+
+.qty-btn {
+    width: 40px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+}
+
+#quantity {
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 16px;
+    border: none;
+}
+
+#unit {
+    width: 50px;
+    border-radius: 10px;
+    border: none;
+    padding: 0 8px;
+}
+
+.date-two-row {
+    width: 345px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* 날짜 사이 간격 */
+}
+
+.date-two-row .date-input {
+    width: calc((345px - 10px) / 2);
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    padding: 0 10px;
+    font-size: 16px;
+    font-family: "Noto Sans KR";
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+
+.temp-buttons {
+    width: 345px;
+    height: 41px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.temp-btn {
+    width: 110px; 
+    height: 41px;
+    
+    background: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+
+    font-size: 15px;
+    padding-left: 10px;
+    cursor: pointer;
+	border: none;
+	color: #24282C;
+}
+
+/* 아이콘 공통 스타일 */
+.icon {
+    display: inline-block;
+}
+
+/* 크기 개별 적용 */
+.icon25 { width: 25px; height: 25px; }
+.icon24 { width: 24px; height: 24px; }
+
+.action-buttons {
+    width: 353px;
+    height: 38px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    top: 525px;
+	left: 20px;
+}
+
+.action-btn {
+    width: 169px;
+    height: 38px;
+    background-color: #D3F36B;
+    border-radius: 20px;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+	color: #24282C;
+}

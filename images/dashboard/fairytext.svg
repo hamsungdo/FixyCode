@@ -1,0 +1,9 @@
+<svg width="239" height="41" viewBox="0 0 239 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M219 0C230.046 7.40162e-06 239 8.95431 239 20V21C239 32.0457 230.046 41 219 41H29.6836C26.1424 40.9999 22.8168 40.0785 19.9316 38.4639L0 39.5342L9.69824 21.7227C9.68972 21.4828 9.68359 21.2419 9.68359 21V20C9.68359 8.95443 18.6381 0.000208514 29.6836 0H219Z" fill="url(#paint0_radial_2638_568)"/>
+<defs>
+<radialGradient id="paint0_radial_2638_568" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(119.5 20.5) scale(119.5 20.5)">
+<stop offset="0.129808" stop-color="#F7F6F0"/>
+<stop offset="1" stop-color="#D3F36B"/>
+</radialGradient>
+</defs>
+</svg>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>FIXY</title>
+<style>
+
+body {
+    margin: 0;
+    font-family: "Noto Sans KR";
+}
+
+.contaioner{
+    width: 393px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #FAFAE2;
+    height: 1066px;
+}
+
+.contaioner .topnav {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 393px;          
+    box-sizing: border-box;
+
+    background: #fff;
+    padding: 6px 19px 6px 20px;
+	z-index: 1000;
+}
+
+.topnav .top {
+    display: grid;
+    grid-template-columns: 40px 1fr 40px;
+    align-items: center;
+    height: 39px;
+}
+.text {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 300;
+}
+.right {
+    display:flex;
+    justify-content:flex-end;
+}
+
+.contaioner .bottom-nav {
+    background-color: #FFFFFF;
+    position: fixed;
+    height: 65px;
+    bottom: 0;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+    display: flex;
+    padding-top: 4px;
+    padding-right: 31px;
+    padding-left: 32px;
+    justify-content: center;
+	box-shadow: 0 -2px 5px 0 rgba(0, 0, 0, 0.25);
+}
+
+.contaioner .bottom-nav .bottom {
+    display: flex;
+    align-items: center;
+    height: 58px;
+    gap: 18px;
+    margin-top: 0px;
+}
+
+.go-index-wrap {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.go-index-btn {
+    padding: 10px 20px;
+    border-radius: 999px;
+    border: none;
+    background: #D3F36B;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.contaioner {
+    width: 393px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #FAFAE2;
+    height: auto;  /* 🔥 높이 고정 제거 */
+    min-height: 100vh;
+
+    /* 🔥 bottom nav 때문에 가려지지 않도록 아래 빈공간 추가 */
+    padding-bottom: 140px;
+}
+
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+<div class="contaioner">
+	<div class="topnav">
+	  <nav class="top">
+	    <div class="left">
+        	<img src="../images/topnav/back.svg" alt="" onclick="history.back()" style="cursor:pointer;"/>
+		</div>
+    	<div class="text">FIXY 스토리</div>
+
+    	<div class="right">
+            <!-- 여기는 그대로 dashboard.html 유지 -->
+            <a href="dashboard.html">
+                <img src="../images/topnav/homelogo.svg" width="28" height="28" alt=""/>
+            </a>
+    	</div>
+      </nav>
+  	</div>
+  	
+    <div>
+  	    <img src="../images/story.png" alt=""/>
+  	</div>
+
+    <!-- ✅ index.jsp로 이동하는 버튼 -->
+<div class="go-index-wrap">
+    <button class="go-index-btn" onclick="location.href='index.jsp'">
+        내 냉장고 메인으로
+    </button>
+</div>
+	
+  	<div class="bottom-nav">
+		<nav class="bottom">
+  			<a href="dashboard.html"><img src="../images/bottomnav/home.svg" alt=""/></a>
+ 			<a href="recipes.html"><img src="../images/bottomnav/recipe.svg" alt=""/></a>
+  			<a href="product_list.jsp"><img src="../images/bottomnav/buy.svg" alt=""/></a>
+  			<a href="story.html"><img src="../images/bottomnav/storySelected.svg" alt=""/></a>
+	  	</nav>
+    </div>
+</div>	
+</body>
+</html>
